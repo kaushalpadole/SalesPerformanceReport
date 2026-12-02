@@ -1,6 +1,6 @@
 # Sales Performance Report — CYKLES
 
-This repository contains a comprehensive Power BI project analyzing sales, products, and customer data for **Cykles**, a fictional global cycling brand (built on the AdventureWorks dataset). The project transforms raw data into actionable insights through a multi-stage ETL and visualization process, with a fully custom brand identity and dashboard design.
+This repository contains a comprehensive Power BI project analyzing sales, products, and customer data for **Cykles**, a fictional global cycling brand (built on the AdventureWorks dataset). The project transforms raw data into actionable insights through a multi-stage ETL and visualization, with a fully custom brand identity and dashboard design.
 
 ---
 
