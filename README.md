@@ -35,18 +35,16 @@ The objective was to build an interactive dashboard solution to provide real-tim
 2. **Dimension Tables (Lookups):** Provide descriptive context for the facts, including Customer, Product, Territory, and a dedicated Calendar table for time-intelligence analysis.
 3. **Snowflake Elements:** The model includes a sub-hierarchy for products (Product Subcategories and Categories) to allow for granular drill-down analysis.
 
-<p align="center">
-  <img src="https://github.com/kaushalpadole/AdventureWorks-Report/blob/main/assets/Data%20Model.png?raw=true" width="900">
-</p>
+<img width="1232" height="722" alt="Data Model" src="https://github.com/user-attachments/assets/ccdf03f3-9070-4afa-8839-6ec4d60ffac0" />
+
 
 ### Technical Implementation Details:
 1. **Cardinality:** Mostly One-to-Many (1:*) relationships, ensuring data integrity and preventing many-to-many ambiguity.
 2. **Filter Direction:** Primarily one-way filtering (from Lookups to Facts) to maintain high performance and predictable DAX results.
 3. **Date Intelligence:** A central Calendar Lookup table is linked to both Sales and Returns, enabling year-over-year comparisons and trend analysis.
 
-<p align="center">
-  <img src="https://github.com/kaushalpadole/AdventureWorks-Report/blob/main/assets/Relationships.png?raw=true" width="900">
-</p>
+<img width="1185" height="810" alt="Relationships" src="https://github.com/user-attachments/assets/3ac6d719-efcf-4347-b096-e9be6620d17f" />
+
 
 ## Step 3: DAX Calculations
 
@@ -69,29 +67,26 @@ Key DAX functions used: `CALCULATE`, `SUMX`, `DIVIDE`, `FILTER`, `ALL`, `DATESYT
 Built **3 interactive dashboards** and **2 AI-powered analytics pages**, all themed around the Cykles brand identity (charcoal dark background, gold + crimson accent palette, custom hexagonal logo).
 
 ### Executive Overview Dashboard
-<p align="center">
-  <img src="https://github.com/kaushalpadole/AdventureWorks-Report/blob/main/assets/Executive%20Overview.png?raw=true" width="900">
-</p>
+
+<img width="1376" height="771" alt="Executive Overview" src="https://github.com/user-attachments/assets/f09a24c3-b21b-4bad-81b9-fa54504f2e9c" />
 
 ### Customer Insights Dashboard
-<p align="center">
-  <img src="https://github.com/kaushalpadole/AdventureWorks-Report/blob/main/assets/Customer%20Insights.png?raw=true" width="900">
-</p>
+
+<img width="1374" height="772" alt="Customer Insights" src="https://github.com/user-attachments/assets/ca16170b-f8f9-4ee2-bbb4-71cf3516db66" />
 
 ### Product Insights Dashboard
-<p align="center">
-  <img src="https://github.com/kaushalpadole/AdventureWorks-Report/blob/main/assets/Product%20Insights.png?raw=true" width="900">
-</p>
+
+<img width="1373" height="773" alt="Product Insights" src="https://github.com/user-attachments/assets/324d12e1-0af1-4079-83c3-dc26dead822c" />
+
 
 ### Orders Decomposition Tree
-<p align="center">
-  <img src="https://github.com/kaushalpadole/AdventureWorks-Report/blob/main/assets/Orders%20Decompostion.png?raw=true" width="900">
-</p>
+
+<img width="1366" height="768" alt="Orders Decompostion" src="https://github.com/user-attachments/assets/23f22a5e-254b-4844-984a-85762aee7958" />
+
 
 ### Key Influencers
-<p align="center">
-  <img src="https://github.com/kaushalpadole/AdventureWorks-Report/blob/main/assets/Key%20Influencers.png?raw=true" width="900">
-</p>
+
+<img width="1372" height="773" alt="Key Influencers" src="https://github.com/user-attachments/assets/935af71b-25b4-4844-a0fe-1403d4139c0a" />
 
 ---
 
